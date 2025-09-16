@@ -1,7 +1,7 @@
 {
   "geo": {
     "city": "Ville",
-    "ISO": "Trouver les codes de pays"
+    "ISO": "Trouver les codes des pays"
   },
   "calc": {
     "title": "Méthode de calcul",
@@ -38,7 +38,7 @@
   "angles": {
     "title": "Angles personnalisés",
     "fajr": "Angle du Fajr (°)",
-    "isha": "Angle de Isha (°)"
+    "isha": "Angle de l'Isha (°)"
   },
   "add": {
     "title": "Afficher les heures supplémentaires"
@@ -52,7 +52,7 @@
     "title": "Thème",
     "system": "Système",
     "dark": "Sombre",
-    "light": "Claire"
+    "light": "Clair"
   },
   "language": "Langue",
   "btn": {
@@ -60,7 +60,7 @@
     "quit": "Quiter"
   },
   "footer": {
-    "version": "prayer times version",
+    "version": "Version de Prayer Times",
     "credits": "Crédits"
   },
   "notification": {
@@ -73,7 +73,7 @@
     ]
   },
   "apiError": {
-    "title": "Oups ! Quelque chose a mal tourné !",
+    "title": "Oups ! Quelque chose à mal tourné !",
     "message": "Il peut y avoir une erreur avec l'API de {{api}}.\n${{err}}"
   },
   "noInternet" : {
